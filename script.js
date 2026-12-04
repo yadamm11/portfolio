@@ -120,7 +120,7 @@
       <div class="video__frame">
         ${id || file ? `
           <button class="video__poster" type="button" aria-label="${title} abspielen">
-            ${poster ? `<img src="${poster}" alt="" loading="lazy" decoding="async">` : ""}
+            ${poster ? `<img src="${poster}" alt="" loading="lazy" decoding="async"${Number(v.zoom) > 0 ? ` style="--zoom:${Number(v.zoom)}"` : ""}>` : ""}
             <span class="video__play"><img src="assets/play.png" alt="" width="256" height="256"></span>
           </button>` : `
           <div class="video__empty">
@@ -220,8 +220,8 @@
   let active = null, routing = Promise.resolve();
 
   function route(first = false) {
-    const name = (location.hash.replace("#", "") || "fotos").toLowerCase();
-    const target = titles[name] ? name : "fotos";
+    const name = (location.hash.replace("#", "") || "videos").toLowerCase();
+    const target = titles[name] ? name : "videos";
     routing = routing.then(() => show(target, first));
   }
   async function show(name, first) {
