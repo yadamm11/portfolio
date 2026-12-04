@@ -51,6 +51,7 @@ const PHOTOS = [
 
 const VIDEOS = [
   { youtube: "https://youtu.be/bLIdyrXrXRo", title: "Island Reise Recap ", info: "" },
+  { youtube: "https://youtu.be/nyk4h0uHGJI", title: "Ticino 2026", info: "" },
   { youtube: "https://youtu.be/zdBmfzcP9TU", title: "Chase your Dreams / Nike Spec Ad", info: "" }, 
   { youtube: "https://youtu.be/oazCLC_1CQA", title: "Summit Wander Cinematic Short", info: "" },
   { youtube: "https://youtu.be/zscj9zY5Bh0", title: "SwissVR / KPMG Event Video ", info: "" },
