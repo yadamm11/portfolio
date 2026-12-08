@@ -18,6 +18,11 @@
    ========================================================== */
 
 const PHOTOS = [
+  { pexels: "41526536", alt: "Pariser Strasse mit Altbauten, Bäumen und Café-Terrasse" },
+  { pexels: "41526535", alt: "Grüne Metro an der Station Rome in Paris" },
+  { pexels: "41526537", alt: "Blick durch eine Pariser Strasse auf den Eiffelturm" },
+  { pexels: "41526538", alt: "Strasse in Paris mit Blick auf Sacré-Cœur im Abendlicht" },
+  { pexels: "41526539", alt: "Arc de Triomphe mit frischen Frühlingsblättern im Vordergrund" },
   { pexels: "40561541", alt: "Zarter Falter ruht auf grünem Grashalm" },
   { pexels: "40561539", alt: "Nahaufnahme einer rosa Kleeblüte mit weichem Hintergrund" },
   { pexels: "40561534", alt: "Foto von Yanic Dammann" },
